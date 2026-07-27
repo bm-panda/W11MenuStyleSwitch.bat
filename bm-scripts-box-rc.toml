@@ -2,7 +2,8 @@
 id = "3fd4f322-ba24-4388-8f52-08785ef2bf23"              
 name = "Win11右键菜单切换"                                    
 desc = "将Windows11右键菜单切换成windows10样式、或恢复win11样式、通过不忙脚本盒子右键触发、可实现快速切换"                                  
-version = "0.1.0"                                        
+version = "0.1.0"       
+icon = 'youjian.png'                                 
 
 [bmscriptsbox.runtime]
 language = "bat"
